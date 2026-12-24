@@ -2,15 +2,23 @@
 
 <img src="./header.svg" width="100%" alt="Jonathan Rodriguez"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1200&color=FF4D5A&center=true&vCenter=true&width=700&height=45&lines=%C2%A1Hola!+Bienvenido+a+mi+perfil;Transformo+ideas+en+c%C3%B3digo;Aprendo+construyendo+proyectos+reales" alt="¡Hola! Bienvenido a mi perfil"/>
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1200&color=FF4D5A&center=true&vCenter=true&width=700&height=45&lines=%C2%A1Hola!+Bienvenido+a+mi+perfil;Transformo+ideas+en+c%C3%B3digo;Aprendo+construyendo+proyectos+reales" alt="¡Hola! Bienvenido a mi perfil"/>
+</p>
 
-<a href="https://www.linkedin.com/in/jonathan-rodr%C3%ADguez-cabrera-ba8486435"><img height="34" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMjAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IndoaXRlIj5pbjwvdGV4dD48L3N2Zz4=&logoColor=white" alt="LinkedIn"/></a>
-&nbsp;&nbsp;
-<a href="mailto:jonathanrodriguezcabrera1811@gmail.com"><img height="34" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-&nbsp;&nbsp;
-<a href="https://jonablog-blog.vercel.app"><img height="34" src="https://img.shields.io/badge/Mi_Blog-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Mi_Blog"/></a>
+<br/>
+
+<p>
+  <a href="https://www.linkedin.com/in/jonathan-rodr%C3%ADguez-cabrera-ba8486435"><img height="34" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMjAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IndoaXRlIj5pbjwvdGV4dD48L3N2Zz4=&logoColor=white" alt="LinkedIn"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:jonathanrodriguezcabrera1811@gmail.com"><img height="34" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://jonablog-blog.vercel.app"><img height="34" src="https://img.shields.io/badge/Mi_Blog-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Mi_Blog"/></a>
+</p>
 
 </div>
+
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:ff4d5a,100:0d1117&height=2" width="100%" alt=""/>
 
@@ -29,7 +37,7 @@ public class Jonathan {
     String[] lenguajes  = {"Kotlin", "Java", "Python", "JavaScript", "C", "C++", "SQL"};
     String[] frameworks = {"Jetpack Compose", "FastAPI", "React", "Astro"};
     String[] aprendo    = {"POO", "Desarrollo web"};
-    String[] siguiente  = {"APIs", "Backend", "Cloud", "Frontend"};
+    String[] siguiente  = {"Inteligencia Artificial y Agentes de IA"};
     String motivacion   = "Construir algo útil, creativo y que solucione algo";
 }
 ```
@@ -43,15 +51,15 @@ public class Jonathan {
 <table>
 <tr>
 <td><b>💻 Lenguajes</b></td>
-<td><img src="https://skillicons.dev/icons?i=kotlin,java,python,js,html,css,c,cpp&theme=dark&perline=10" height="40" alt="Lenguajes"/></td>
+<td><img src="https://skillicons.dev/icons?i=kotlin,java,python,js,c,cpp&theme=dark&perline=10" height="40" alt="Lenguajes"/></td>
 </tr>
 <tr>
-<td><b>⚙️ Frameworks</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,astro,fastapi&theme=dark&perline=10" height="40" alt="Frameworks"/></td>
+<td><b>🎨 Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,react,astro&theme=dark&perline=10" height="40" alt="Frontend"/></td>
 </tr>
 <tr>
-<td><b>🗄️ Bases de datos</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark&perline=10" height="40" alt="Bases de datos"/></td>
+<td><b>⚙️ Backend y bases de datos</b></td>
+<td><img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql,sqlite&theme=dark&perline=10" height="40" alt="Backend y bases de datos"/></td>
 </tr>
 <tr>
 <td><b>☁️ Cloud y herramientas</b></td>
@@ -71,6 +79,10 @@ public class Jonathan {
 <a href="https://github.com/JonnySDE/EduControl"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:7a3000,100:e76f00&height=140&text=EduControl&fontSize=44&fontColor=ffffff&desc=Gesti%C3%B3n%20escolar&descSize=18&descAlignY=72&fontAlignY=42" width="100%" alt="EduControl"/></a>
 <p>Sistema desarrollado para la primaria Ignacio Zaragoza Seguin. Permite registrar, organizar y calcular evaluaciones académicas.</p>
 <img height="28" src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img height="28" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+<img height="28" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+<img height="28" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img height="28" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 <br/><br/>
 <a href="https://github.com/JonnySDE/EduControl"><b>Ver repositorio →</b></a>
 </td>
