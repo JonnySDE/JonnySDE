@@ -1,44 +1,40 @@
-<p align="center">
-  <img src="https://miro.medium.com/max/2048/1*OohqW5DGh9CQS4hLY5FXzA.png" height="230"/>
-</p>
-<hr>
-<h1 align="center">I'm <a href="https://github.com/Aryagm">Jonathan Rodriguez<a><img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/></h1>
-<Br>
-<h1>About Me...</h1>
+<div align="center">
 
-Soy estudiante de Ingeniería en Tecnología de la Información e Innovación Digital. Empece hace un año sin conocimiento previo y le he adquirido gran cariño a la programación. Estoy empezando a adquirir  conocimientos basicos para el Fronted y Backend. Me encanta aprender y construir algo nuevo, productivo, innovador, creativo y que solucione algo. 
-- 💻: He trabajado los lenguajes de programación C, C++ y Python
-- 🌱: Este cuatrimestre aprenderé Programación Orientada a Objetos y desarrrollo web
-- 📚: Actualmente estaba en cursos de Java y Html
-- 🚩: Próximas metas: Desarrollo Web. Base de Datos, APIs, Backend y Fronted
-<br/>
-<h4>Redes y Contacto</h4>
-<p>
-<a href="https://github.com/JonnySDE" target="_blank"><img alt="github"  src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="mailto:jonathanrodriguezcabrera1811@gmail.com" target="_blank"><img  alt="gmail"  src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
-<br/>
- <h2><img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25px"> Habilidades</h2>
+<img src="./header.svg" width="100%" alt="Jonathan Rodriguez, futuro Software Development Engineer"/>
 
-<p>Lenguajes</p>
-<span> 
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
-</span>  
-
-<h4>Bases de Datos</h4>
-<span>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-</span>  
-<br/>
-
-<br/>
-⚙️ &nbsp;GitHub Analytics
-<br/>
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=JonnySDE&theme=algolia&hide_border=true&mode=weekly)](https://git.io/streak-stats)
-![](https://github-readme-stats-eight-theta.vercel.app/api?username=JonnySDE&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF4D5A&center=true&vCenter=true&width=600&lines=C+%7C+C%2B%2B+%7C+Python;Aprendiendo+Java+y+desarrollo+web;Construyo+soluciones+%C3%BAtiles+y+creativas" alt="Tecnologías y enfoque"/>
 
 </div>
+
+## 👨‍💻 Sobre mí
+
+Soy estudiante de **Ingeniería en Tecnologías de la Información e Innovación Digital**. Empecé a programar sin conocimientos previos y le he tomado un gran cariño. Me encanta aprender y construir soluciones útiles, innovadoras y creativas.
+
+- 🔭 **Ahora:** Programación Orientada a Objetos y desarrollo web
+- 📚 **Aprendiendo:** Java y HTML
+- 🎯 **Próximas metas:** bases de datos, APIs, backend y frontend
+
+## 🛠️ Tecnologías
+
+![C](https://img.shields.io/badge/C-8B1E2B?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-A62535?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-CC2F3F?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E63E4D?style=for-the-badge&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-FF4D5A?style=for-the-badge&logo=mysql&logoColor=white)
+
+## 🚀 Proyecto destacado
+
+### [Probabilidad y Estadística](https://github.com/JonnySDE/Proyecto-Probabilidad-y-Estadistica)
+Documentación del desarrollo de una aplicación con **Streamlit** sobre distribuciones de probabilidad y pruebas de hipótesis.
+
+## 🐍 Mis contribuciones
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/JonnySDE/JonnySDE/output/snake.svg" width="100%" alt="Serpiente de contribuciones"/>
+</div>
+
+<!-- CONTACTO: agrega tus datos y quita estas marcas
+## 📫 Contacto
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-CC2F3F?style=for-the-badge)](TU_URL_DE_LINKEDIN)
+[![Correo](https://img.shields.io/badge/Correo-8B1E2B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_CORREO)
+-->
